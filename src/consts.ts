@@ -1,12 +1,12 @@
 // Site Configuration
 // Centralized configuration for site metadata, SEO, and branding
 
-export const SITE_TITLE = 'Demo: Ink - Blog Landing Page | Shadcn Studio'
+export const SITE_TITLE = 'Living Life'
 export const SITE_DESCRIPTION =
   'Ink is a free Shadcn UI Blog Landing Page template to publish articles, insights, and categories with a clean, fast, and readable layout.'
 
-export const GITHUB_URL = 'https://github.com/yourusername/master-shadcn-astro'
-export const SITE_URL = 'https://shadcnstudio.com/'
+export const GITHUB_URL = 'https://github.com/theapplegtaes/master-shadcn-astro'
+export const SITE_URL = 'https://ink.paulapplegate.com/'
 
 export const SITE_METADATA = {
   title: {
@@ -33,7 +33,7 @@ export const SITE_METADATA = {
     'typescript'
   ],
   authors: [{ name: 'shadcn Studio', url: SITE_URL }],
-  creator: 'shadcn Studio',
+  creator: 'Paul Applegate',
   publisher: 'shadcn Studio',
   robots: {
     index: true,
